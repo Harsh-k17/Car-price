@@ -1,3 +1,3 @@
-# Used Car Price Estimator
+Car Price Estimator
 
-**Live Demo:  https://car-price-4fmmbynbanb3emdgqwycrq.streamlit.app/
+Live Demo:  https://car-price-4fmmbynbanb3emdgqwycrq.streamlit.app/
